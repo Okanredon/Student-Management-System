@@ -17,13 +17,13 @@ body {
 
 .sidebar {
   width: 220px;
-  background-color: #ffffff;
+  background-color: #1e293b;
   border-right: 1px solid #dddddd;
   padding: 20px;
 }
 
 .brand {
-  color: #2b6cb0;
+  color: #ffffff;
   margin-bottom: 20px;
 }
 
@@ -34,7 +34,7 @@ body {
 
 .nav-link {
   text-decoration: none;
-  color: #555555;
+  color: #cbd5e1;
   padding: 10px;
   margin-bottom: 5px;
   border-radius: 5px;
@@ -42,8 +42,8 @@ body {
 
 .nav-link.active,
 .nav-link:hover {
-  background-color: #e6f0ff;
-  color: #2b6cb0;
+ background-color: #2563eb;
+  color: #ffffff;
 }
 
 .main-content {
